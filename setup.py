@@ -7,4 +7,4 @@ setup(
     author_email="kalyanmurapaka274@gmail.com",
     url=f"https://github.com/KalyanM45/End-to-End-Chest-Disease-Classification",
     packages=find_packages(),   
-)
+) 
